@@ -1,6 +1,6 @@
 # Knoree Vision
 
-Dedicated site for **Knoree Vision** — CCTV Camera Footage Intelligence (`vision.knoree.com`), part of **Knoree Labs Private Limited**.
+Dedicated site for **Knoree Vision** — CCTV Camera Footage Intelligence (`vision.knoree.com`), part of **Knoree Labs**.
 
 ## Hosting
 
